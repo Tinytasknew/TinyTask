@@ -1,61 +1,32 @@
-# TinyTask
-TinyTask pro is a free Mouse and Keyboard automation software https://Tinytask.org
-download latest updated Software from https://tinytask.org/versions
-Tinytask pro also work with excel automation using hotkeys, 
-Here is the totorial for sending auto emails https://youtu.be/25O6eSnbCe4?si=mxM__3K370zNBMHG
+# TinyTask Pro — Windows Macro Recorder
 
-TinyTask Pro Development Update – Building a Modern Windows Automation Tool
+TinyTask Pro is a free, independently developed desktop automation tool for Windows 10 and 11. It records mouse and keyboard actions so repetitive workflows can be replayed without writing scripts. It is maintained by Muhammad Qasim Khalid and distributed through [TinyTask.org](https://tinytask.org/).
 
-Over the past few months, TinyTask Pro has continued to evolve with a clear goal: create a lightweight Windows automation tool that remains simple for beginners while adding features that advanced users have been asking for.
+## Current release: TinyTask Pro v3.1
 
-Unlike many automation tools that require scripting knowledge, TinyTask Pro focuses on recording real keyboard and mouse actions that can be replayed whenever needed. This makes it useful for repetitive office work, testing, demonstrations, and everyday productivity.
+Version 3.1 builds on the original recording and playback workflow with more control over reusable macros. For current version details and distribution instructions, use the [v3.1 release information](https://tinytask.org/tinytask-pro-v3-1/) and [download guide](https://tinytask.org/download-guide/).
 
-Current Features
-Record mouse and keyboard activity
-Save and load automation macros
-Adjustable playback speed
-Loop playback
-Emergency stop (ESC)
-Smooth playback mode
-Lightweight Windows application
-Simple interface with no scripting required
-What We're Working On
+### What you can do
 
-Development is now focused on expanding TinyTask Pro into a more capable productivity tool while keeping the software lightweight.
+- Record mouse and keyboard actions using global shortcuts: F8 to record, F9 to stop and F10 to play.
+- Edit recorded steps, adjust playback timing, repeat saved macros and use an emergency stop.
+- Use window-relative coordinates and smart waits for workflows where timing and window placement matter.
+- Organize reusable recordings in a searchable macro library.
+- Use variables, conditions and CSV or XLSX row processing for structured repetitive tasks.
+- Schedule a saved workflow and manage it from the system tray.
 
-Upcoming improvements include:
+### Getting started
 
-Global keyboard shortcuts
-Better DPI scaling support
-Relative mouse coordinates
-Smart waiting between actions
-Macro library
-Searchable macro manager
-CSV automation support
-Variables and conditional actions
-Built-in scheduler
-Better Windows 11 compatibility
-Why TinyTask Pro?
+1. Review the [available TinyTask versions](https://tinytask.org/versions/) and choose the appropriate Windows release.
+2. Record a short workflow in the application you want to automate.
+3. Review the steps and test the recording once in a safe, non-production environment before using repeated or scheduled playback.
 
-Many users appreciate the simplicity of traditional macro recorders but also need features that make automation practical for modern workflows.
+For an example of an office workflow, see the project's [Excel and email automation video tutorial](https://youtu.be/25O6eSnbCe4?si=mxM__3K370zNBMHG).
 
-TinyTask Pro aims to bridge that gap by combining:
+## Project information
 
-Ease of use
-Modern Windows compatibility
-Reliable playback
-Lightweight performance
-Continuous development
-Community Feedback
+TinyTask Pro is a separate product from the legacy TinyTask 1.77 application; it is not a mirror, modification or repackaged copy. This repository contains project information and distributed files. See the repository's Disclaimer for more about its identity.
 
-User feedback continues to shape the roadmap. Every suggestion helps prioritize future improvements and refine the overall experience.
+Official website: [https://tinytask.org/](https://tinytask.org/)
 
-Learn More
-
-Website:
-https://tinytask.org
-
-GitHub Repository:
-https://github.com/Tinytasknew/TinyTask
-
-Thank you to everyone who has supported the project by testing new features, reporting bugs, and sharing ideas. More updates are coming as development continues.
+Feedback and reproducible bug reports are welcome through the repository's Issues page. Please avoid including passwords, private files or other sensitive information in public reports.
